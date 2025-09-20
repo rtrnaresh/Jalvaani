@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SIH 2025 — Signboard Transliteration</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Jal Vaani</h1> <br>
+    <h3>by Tech Bloomers</h3>
+
+    <form id="uploadForm">
+      <label class="file-label">
+        <input id="imageInput" name="image" type="file" accept="image/*" />
+        <span>Select image of signboard</span>
+      </label>
+
+      <div class="controls">
+        <label for="targetScript">Target script:</label>
+        <select id="targetScript" name="target_script">
+          <option value="Devanagari">Devanagari (हिंदी)</option>
+          <option value="Gurmukhi">Gurmukhi (ਪੰਜਾਬੀ)</option>
+          <option value="Bengali">Bengali (বাংলা)</option>
+          <option value="Gujarati">Gujarati (ગુજરાતી)</option>
+          <option value="Oriya">Oriya (ଓଡ଼ିଆ)</option>
+          <option value="Telugu">Telugu (తెలుగు)</option>
+          <option value="Kannada">Kannada (ಕನ್ನಡ)</option>
+          <option value="Malayalam">Malayalam (മലയാളം)</option>
+          <option value="Tamil">Tamil (தமிழ்)</option>
+          <option value="Latin">Latin (Roman)</option>
+        </select>
+      </div>
+
+      <button id="submitBtn" type="submit">Upload & Transliterate</button>
+    </form>
+
+    <div id="previewArea" class="card hidden">
+      <h2>Preview</h2>
+      <img id="previewImage" alt="preview" />
+    </div>
+
+    <div id="resultArea" class="card hidden">
+      <h2>Results</h2>
+      <p><strong>Detected script:</strong> <span id="detectedScript">—</span></p>
+      <p><strong>Extracted text (OCR):</strong></p>
+      <pre id="ocrText"></pre>
+      <p><strong>Transliterated text:</strong></p>
+      <pre id="transText"></pre>
+    </div>
+
+    <div id="status" class="status"></div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+:root {
+  --bg: #f7fafc;
+  --card: #fff;
+  --accent: #1f6feb;
+  --muted: #6b7280;
+}
+
+* { box-sizing: border-box; font-family: Inter, system-ui, Arial, sans-serif; }
+body { margin: 0; background: var(--bg); color: #111827; padding: 30px; }
+.container { max-width: 900px; margin: 0 auto; }
+
+h1 { margin-bottom: 12px; font-size: 1.6rem; }
+.card { background: var(--card); padding: 16px; border-radius: 10px; box-shadow: 0 6px 20px rgba(15,23,42,0.06); margin-top: 16px; }
+.file-label { display: inline-block; padding: 10px 14px; border-radius: 8px; background: white; border: 1px dashed #d1d5db; cursor: pointer; margin-bottom: 12px; }
+.file-label input { display: none; }
+.controls { margin: 8px 0 12px; display:flex; gap:12px; align-items:center; }
+select { padding: 8px; border-radius: 8px; border:1px solid #d1d5db; }
+button { background: var(--accent); color: white; border: none; padding: 10px 14px; border-radius: 8px; cursor: pointer; }
+#previewImage { max-width: 100%; height: auto; display:block; margin-top: 8px; border-radius:6px; }
+pre { background:#f3f4f6; padding:12px; border-radius:8px; white-space: pre-wrap; word-wrap: break-word; }
+.status { margin-top:12px; color: var(--muted); }
+.hidden { display: none; }
